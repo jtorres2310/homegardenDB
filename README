@@ -1,0 +1,97 @@
+# Home Garden Chemical & Remedy Explorer
+
+## Overview
+
+A Streamlit application for searching garden chemicals by name, chemical type,
+and environmental issue. It displays associated health and environmental
+issues, alternative remedies and benefits, and recent searches for registered
+users.
+
+## Requirements
+
+- Python 3
+- PostgreSQL
+- Packages listed in `requirements.txt`
+
+## Project files
+
+```text
+final_project/
+├── README.md
+├── [your_app_file].py
+├── schema.sql
+├── insertion.sql
+├── requirements.txt
+├── .streamlit/
+│   └── secrets.toml
+└── data/
+    └── [your data files, if applicable]
+```
+
+## Set up the database
+
+1. Start PostgreSQL.
+2. Create a database named `[your_database_name]`.
+3. From this folder, create the tables and load the data:
+
+   ```bash
+   psql -U [your_postgres_username] -d [your_database_name] -f schema.sql
+   psql -U [your_postgres_username] -d [your_database_name] -f insertion.sql
+   ```
+
+   If your SQL files or data files are in different folders, update these paths.
+   The loading procedure populates the tables with [briefly describe your data
+   and confirm the row count per table].
+
+## Configure the database connection
+
+The app reads its PostgreSQL connection settings from
+`.streamlit/secrets.toml` using `st.secrets["postgres"]`. Create that file
+locally with the connection settings expected by your PostgreSQL setup:
+
+```toml
+[postgres]
+host = "localhost"
+port = 5432
+dbname = "[your_database_name]"
+user = "[your_postgres_username]"
+password = "[your_local_password]"
+```
+
+Do not include a real password in the submitted README or publicly shared files.
+
+## Install and run
+
+Open Terminal and run:
+
+```bash
+cd "/Users/jrt/Documents/streamlit/final_project"
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+streamlit run [your_app_file].py
+```
+
+Replace `[your_app_file].py` with the name of your Python app file. Streamlit
+will print a local address to open in your browser.
+
+## Main interactions
+
+- Choose an active user, or select Guest.
+- Filter chemicals by type.
+- Search by chemical name.
+- Filter by environmental issue.
+- View chemical-related health issues, environmental issues, and remedies.
+- View recent searches; registered users can clear their own search history.
+
+[Adjust this list so it accurately describes the controls and behavior in
+the submitted app.]
+
+## Troubleshooting
+
+- **Database connection error:** Check that PostgreSQL is running, the database
+  exists, and `.streamlit/secrets.toml` has valid connection settings.
+- **Missing package:** Activate `.venv` and run
+  `python -m pip install -r requirements.txt`.
+- **SQL or data file not found:** Confirm that the paths in the commands above
+  match the submitted folder structure.
