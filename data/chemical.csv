@@ -1,0 +1,101 @@
+chemical_id,name,type
+1,Pyrethrin - Home garden formulation,pesticide
+2,Pyrethrin - Concentrate formulation,pesticide
+3,Permethrin - Home garden formulation,pesticide
+4,Permethrin - Concentrate formulation,pesticide
+5,Bifenthrin - Home garden formulation,pesticide
+6,Bifenthrin - Concentrate formulation,pesticide
+7,Cypermethrin - Home garden formulation,pesticide
+8,Cypermethrin - Concentrate formulation,pesticide
+9,Deltamethrin - Home garden formulation,pesticide
+10,Deltamethrin - Concentrate formulation,pesticide
+11,Lambda-cyhalothrin - Home garden formulation,pesticide
+12,Lambda-cyhalothrin - Concentrate formulation,pesticide
+13,Esfenvalerate - Home garden formulation,pesticide
+14,Esfenvalerate - Concentrate formulation,pesticide
+15,Malathion - Home garden formulation,pesticide
+16,Malathion - Concentrate formulation,pesticide
+17,Carbaryl - Home garden formulation,pesticide
+18,Carbaryl - Concentrate formulation,pesticide
+19,Spinosad - Home garden formulation,pesticide
+20,Spinosad - Concentrate formulation,pesticide
+21,Azadirachtin - Home garden formulation,pesticide
+22,Azadirachtin - Concentrate formulation,pesticide
+23,Insecticidal soap - Home garden formulation,pesticide
+24,Insecticidal soap - Concentrate formulation,pesticide
+25,Horticultural oil - Home garden formulation,pesticide
+26,Horticultural oil - Concentrate formulation,pesticide
+27,Bacillus thuringiensis kurstaki - Home garden formulation,pesticide
+28,Bacillus thuringiensis kurstaki - Concentrate formulation,pesticide
+29,Bacillus thuringiensis israelensis - Home garden formulation,pesticide
+30,Bacillus thuringiensis israelensis - Concentrate formulation,pesticide
+31,Imidacloprid - Home garden formulation,pesticide
+32,Imidacloprid - Concentrate formulation,pesticide
+33,Acetamiprid - Home garden formulation,pesticide
+34,Acetamiprid - Concentrate formulation,pesticide
+35,Dinotefuran - Home garden formulation,pesticide
+36,Dinotefuran - Concentrate formulation,pesticide
+37,Chlorantraniliprole - Home garden formulation,pesticide
+38,Chlorantraniliprole - Concentrate formulation,pesticide
+39,Iron phosphate - Home garden formulation,pesticide
+40,Iron phosphate - Concentrate formulation,pesticide
+41,Glyphosate - Home garden formulation,herbicide
+42,Glyphosate - Concentrate formulation,herbicide
+43,"2,4-D - Home garden formulation",herbicide
+44,"2,4-D - Concentrate formulation",herbicide
+45,Dicamba - Home garden formulation,herbicide
+46,Dicamba - Concentrate formulation,herbicide
+47,Mecoprop-P - Home garden formulation,herbicide
+48,Mecoprop-P - Concentrate formulation,herbicide
+49,MCPA - Home garden formulation,herbicide
+50,MCPA - Concentrate formulation,herbicide
+51,Triclopyr - Home garden formulation,herbicide
+52,Triclopyr - Concentrate formulation,herbicide
+53,Fluazifop-P-butyl - Home garden formulation,herbicide
+54,Fluazifop-P-butyl - Concentrate formulation,herbicide
+55,Sethoxydim - Home garden formulation,herbicide
+56,Sethoxydim - Concentrate formulation,herbicide
+57,Clethodim - Home garden formulation,herbicide
+58,Clethodim - Concentrate formulation,herbicide
+59,Pelargonic acid - Home garden formulation,herbicide
+60,Pelargonic acid - Concentrate formulation,herbicide
+61,Diquat dibromide - Home garden formulation,herbicide
+62,Diquat dibromide - Concentrate formulation,herbicide
+63,Pendimethalin - Home garden formulation,herbicide
+64,Pendimethalin - Concentrate formulation,herbicide
+65,Prodiamine - Home garden formulation,herbicide
+66,Prodiamine - Concentrate formulation,herbicide
+67,Dithiopyr - Home garden formulation,herbicide
+68,Dithiopyr - Concentrate formulation,herbicide
+69,Corn gluten meal - Home garden formulation,herbicide
+70,Corn gluten meal - Concentrate formulation,herbicide
+71,Copper hydroxide - Home garden formulation,fungicide
+72,Copper hydroxide - Concentrate formulation,fungicide
+73,Copper octanoate - Home garden formulation,fungicide
+74,Copper octanoate - Concentrate formulation,fungicide
+75,Copper sulfate - Home garden formulation,fungicide
+76,Copper sulfate - Concentrate formulation,fungicide
+77,Sulfur - Home garden formulation,fungicide
+78,Sulfur - Concentrate formulation,fungicide
+79,Potassium bicarbonate - Home garden formulation,fungicide
+80,Potassium bicarbonate - Concentrate formulation,fungicide
+81,Chlorothalonil - Home garden formulation,fungicide
+82,Chlorothalonil - Concentrate formulation,fungicide
+83,Mancozeb - Home garden formulation,fungicide
+84,Mancozeb - Concentrate formulation,fungicide
+85,Myclobutanil - Home garden formulation,fungicide
+86,Myclobutanil - Concentrate formulation,fungicide
+87,Propiconazole - Home garden formulation,fungicide
+88,Propiconazole - Concentrate formulation,fungicide
+89,Tebuconazole - Home garden formulation,fungicide
+90,Tebuconazole - Concentrate formulation,fungicide
+91,Azoxystrobin - Home garden formulation,fungicide
+92,Azoxystrobin - Concentrate formulation,fungicide
+93,Trifloxystrobin - Home garden formulation,fungicide
+94,Trifloxystrobin - Concentrate formulation,fungicide
+95,Bacillus subtilis - Home garden formulation,fungicide
+96,Bacillus subtilis - Concentrate formulation,fungicide
+97,Bacillus amyloliquefaciens - Home garden formulation,fungicide
+98,Bacillus amyloliquefaciens - Concentrate formulation,fungicide
+99,Neem oil - Home garden formulation,fungicide
+100,Neem oil - Concentrate formulation,fungicide

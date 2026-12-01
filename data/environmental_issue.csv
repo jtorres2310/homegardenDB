@@ -1,0 +1,101 @@
+environmental_issue_id,name,description
+1,Pollinator contact near flower beds,Non-target pollinators may encounter residues; setting: near flower beds.
+2,Pollinator contact near vegetable plots,Non-target pollinators may encounter residues; setting: near vegetable plots.
+3,Pollinator contact near lawns,Non-target pollinators may encounter residues; setting: near lawns.
+4,Pollinator contact near waterways,Non-target pollinators may encounter residues; setting: near waterways.
+5,Pollinator contact in container gardens,Non-target pollinators may encounter residues; setting: in container gardens.
+6,Aquatic organism exposure near flower beds,Runoff may reach aquatic habitats; setting: near flower beds.
+7,Aquatic organism exposure near vegetable plots,Runoff may reach aquatic habitats; setting: near vegetable plots.
+8,Aquatic organism exposure near lawns,Runoff may reach aquatic habitats; setting: near lawns.
+9,Aquatic organism exposure near waterways,Runoff may reach aquatic habitats; setting: near waterways.
+10,Aquatic organism exposure in container gardens,Runoff may reach aquatic habitats; setting: in container gardens.
+11,Soil organism exposure near flower beds,Soil biota may contact residues; setting: near flower beds.
+12,Soil organism exposure near vegetable plots,Soil biota may contact residues; setting: near vegetable plots.
+13,Soil organism exposure near lawns,Soil biota may contact residues; setting: near lawns.
+14,Soil organism exposure near waterways,Soil biota may contact residues; setting: near waterways.
+15,Soil organism exposure in container gardens,Soil biota may contact residues; setting: in container gardens.
+16,Beneficial insect exposure near flower beds,Natural enemies may be affected; setting: near flower beds.
+17,Beneficial insect exposure near vegetable plots,Natural enemies may be affected; setting: near vegetable plots.
+18,Beneficial insect exposure near lawns,Natural enemies may be affected; setting: near lawns.
+19,Beneficial insect exposure near waterways,Natural enemies may be affected; setting: near waterways.
+20,Beneficial insect exposure in container gardens,Natural enemies may be affected; setting: in container gardens.
+21,Spray drift near flower beds,Droplets may move beyond target; setting: near flower beds.
+22,Spray drift near vegetable plots,Droplets may move beyond target; setting: near vegetable plots.
+23,Spray drift near lawns,Droplets may move beyond target; setting: near lawns.
+24,Spray drift near waterways,Droplets may move beyond target; setting: near waterways.
+25,Spray drift in container gardens,Droplets may move beyond target; setting: in container gardens.
+26,Surface water runoff near flower beds,Rain can transport residues; setting: near flower beds.
+27,Surface water runoff near vegetable plots,Rain can transport residues; setting: near vegetable plots.
+28,Surface water runoff near lawns,Rain can transport residues; setting: near lawns.
+29,Surface water runoff near waterways,Rain can transport residues; setting: near waterways.
+30,Surface water runoff in container gardens,Rain can transport residues; setting: in container gardens.
+31,Groundwater movement near flower beds,Some substances may move through soil; setting: near flower beds.
+32,Groundwater movement near vegetable plots,Some substances may move through soil; setting: near vegetable plots.
+33,Groundwater movement near lawns,Some substances may move through soil; setting: near lawns.
+34,Groundwater movement near waterways,Some substances may move through soil; setting: near waterways.
+35,Groundwater movement in container gardens,Some substances may move through soil; setting: in container gardens.
+36,Plant phytotoxicity near flower beds,Sensitive plants may be injured; setting: near flower beds.
+37,Plant phytotoxicity near vegetable plots,Sensitive plants may be injured; setting: near vegetable plots.
+38,Plant phytotoxicity near lawns,Sensitive plants may be injured; setting: near lawns.
+39,Plant phytotoxicity near waterways,Sensitive plants may be injured; setting: near waterways.
+40,Plant phytotoxicity in container gardens,Sensitive plants may be injured; setting: in container gardens.
+41,Non-target vegetation damage near flower beds,Nearby plants may be affected; setting: near flower beds.
+42,Non-target vegetation damage near vegetable plots,Nearby plants may be affected; setting: near vegetable plots.
+43,Non-target vegetation damage near lawns,Nearby plants may be affected; setting: near lawns.
+44,Non-target vegetation damage near waterways,Nearby plants may be affected; setting: near waterways.
+45,Non-target vegetation damage in container gardens,Nearby plants may be affected; setting: in container gardens.
+46,Persistence in soil near flower beds,Residues may remain in soil; setting: near flower beds.
+47,Persistence in soil near vegetable plots,Residues may remain in soil; setting: near vegetable plots.
+48,Persistence in soil near lawns,Residues may remain in soil; setting: near lawns.
+49,Persistence in soil near waterways,Residues may remain in soil; setting: near waterways.
+50,Persistence in soil in container gardens,Residues may remain in soil; setting: in container gardens.
+51,Resistance selection near flower beds,Repeated use can select resistance; setting: near flower beds.
+52,Resistance selection near vegetable plots,Repeated use can select resistance; setting: near vegetable plots.
+53,Resistance selection near lawns,Repeated use can select resistance; setting: near lawns.
+54,Resistance selection near waterways,Repeated use can select resistance; setting: near waterways.
+55,Resistance selection in container gardens,Repeated use can select resistance; setting: in container gardens.
+56,Habitat disruption near flower beds,Treatments may alter habitat; setting: near flower beds.
+57,Habitat disruption near vegetable plots,Treatments may alter habitat; setting: near vegetable plots.
+58,Habitat disruption near lawns,Treatments may alter habitat; setting: near lawns.
+59,Habitat disruption near waterways,Treatments may alter habitat; setting: near waterways.
+60,Habitat disruption in container gardens,Treatments may alter habitat; setting: in container gardens.
+61,Bird exposure near flower beds,Birds may contact treated areas; setting: near flower beds.
+62,Bird exposure near vegetable plots,Birds may contact treated areas; setting: near vegetable plots.
+63,Bird exposure near lawns,Birds may contact treated areas; setting: near lawns.
+64,Bird exposure near waterways,Birds may contact treated areas; setting: near waterways.
+65,Bird exposure in container gardens,Birds may contact treated areas; setting: in container gardens.
+66,Earthworm exposure near flower beds,Soil organisms may be exposed; setting: near flower beds.
+67,Earthworm exposure near vegetable plots,Soil organisms may be exposed; setting: near vegetable plots.
+68,Earthworm exposure near lawns,Soil organisms may be exposed; setting: near lawns.
+69,Earthworm exposure near waterways,Soil organisms may be exposed; setting: near waterways.
+70,Earthworm exposure in container gardens,Soil organisms may be exposed; setting: in container gardens.
+71,Microbial community change near flower beds,Soil microbes may be affected; setting: near flower beds.
+72,Microbial community change near vegetable plots,Soil microbes may be affected; setting: near vegetable plots.
+73,Microbial community change near lawns,Soil microbes may be affected; setting: near lawns.
+74,Microbial community change near waterways,Soil microbes may be affected; setting: near waterways.
+75,Microbial community change in container gardens,Soil microbes may be affected; setting: in container gardens.
+76,Compost contamination near flower beds,Treated material may enter compost; setting: near flower beds.
+77,Compost contamination near vegetable plots,Treated material may enter compost; setting: near vegetable plots.
+78,Compost contamination near lawns,Treated material may enter compost; setting: near lawns.
+79,Compost contamination near waterways,Treated material may enter compost; setting: near waterways.
+80,Compost contamination in container gardens,Treated material may enter compost; setting: in container gardens.
+81,Rainfall transport near flower beds,Stormwater can carry residues; setting: near flower beds.
+82,Rainfall transport near vegetable plots,Stormwater can carry residues; setting: near vegetable plots.
+83,Rainfall transport near lawns,Stormwater can carry residues; setting: near lawns.
+84,Rainfall transport near waterways,Stormwater can carry residues; setting: near waterways.
+85,Rainfall transport in container gardens,Stormwater can carry residues; setting: in container gardens.
+86,Garden pond exposure near flower beds,Nearby ponds may receive residues; setting: near flower beds.
+87,Garden pond exposure near vegetable plots,Nearby ponds may receive residues; setting: near vegetable plots.
+88,Garden pond exposure near lawns,Nearby ponds may receive residues; setting: near lawns.
+89,Garden pond exposure near waterways,Nearby ponds may receive residues; setting: near waterways.
+90,Garden pond exposure in container gardens,Nearby ponds may receive residues; setting: in container gardens.
+91,Food web disruption near flower beds,Non-target effects may propagate; setting: near flower beds.
+92,Food web disruption near vegetable plots,Non-target effects may propagate; setting: near vegetable plots.
+93,Food web disruption near lawns,Non-target effects may propagate; setting: near lawns.
+94,Food web disruption near waterways,Non-target effects may propagate; setting: near waterways.
+95,Food web disruption in container gardens,Non-target effects may propagate; setting: in container gardens.
+96,Repeated application burden near flower beds,Frequent treatment increases inputs; setting: near flower beds.
+97,Repeated application burden near vegetable plots,Frequent treatment increases inputs; setting: near vegetable plots.
+98,Repeated application burden near lawns,Frequent treatment increases inputs; setting: near lawns.
+99,Repeated application burden near waterways,Frequent treatment increases inputs; setting: near waterways.
+100,Repeated application burden in container gardens,Frequent treatment increases inputs; setting: in container gardens.

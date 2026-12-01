@@ -1,0 +1,11 @@
+app_user: 120
+chemical: 100
+environmental_issue: 100
+health_issue: 100
+remedy: 100
+search: 240
+remedy_benefit: 100
+search_chemical: 480
+chemical_environmental_issue: 300
+chemical_health_issue: 300
+chemical_remedy: 300

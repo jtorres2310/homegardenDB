@@ -1,0 +1,101 @@
+health_issue_id,name,description
+1,Skin irritation during mixing,Contact may irritate skin; context: during mixing.
+2,Skin irritation during spraying,Contact may irritate skin; context: during spraying.
+3,Skin irritation after application,Contact may irritate skin; context: after application.
+4,Skin irritation with repeated handling,Contact may irritate skin; context: with repeated handling.
+5,Skin irritation during cleanup,Contact may irritate skin; context: during cleanup.
+6,Eye irritation during mixing,Splashes may irritate eyes; context: during mixing.
+7,Eye irritation during spraying,Splashes may irritate eyes; context: during spraying.
+8,Eye irritation after application,Splashes may irritate eyes; context: after application.
+9,Eye irritation with repeated handling,Splashes may irritate eyes; context: with repeated handling.
+10,Eye irritation during cleanup,Splashes may irritate eyes; context: during cleanup.
+11,Respiratory irritation during mixing,Mist may irritate airways; context: during mixing.
+12,Respiratory irritation during spraying,Mist may irritate airways; context: during spraying.
+13,Respiratory irritation after application,Mist may irritate airways; context: after application.
+14,Respiratory irritation with repeated handling,Mist may irritate airways; context: with repeated handling.
+15,Respiratory irritation during cleanup,Mist may irritate airways; context: during cleanup.
+16,Headache during mixing,Exposure may be associated with headache; context: during mixing.
+17,Headache during spraying,Exposure may be associated with headache; context: during spraying.
+18,Headache after application,Exposure may be associated with headache; context: after application.
+19,Headache with repeated handling,Exposure may be associated with headache; context: with repeated handling.
+20,Headache during cleanup,Exposure may be associated with headache; context: during cleanup.
+21,Nausea during mixing,Exposure may cause nausea; context: during mixing.
+22,Nausea during spraying,Exposure may cause nausea; context: during spraying.
+23,Nausea after application,Exposure may cause nausea; context: after application.
+24,Nausea with repeated handling,Exposure may cause nausea; context: with repeated handling.
+25,Nausea during cleanup,Exposure may cause nausea; context: during cleanup.
+26,Dizziness during mixing,Exposure may cause dizziness; context: during mixing.
+27,Dizziness during spraying,Exposure may cause dizziness; context: during spraying.
+28,Dizziness after application,Exposure may cause dizziness; context: after application.
+29,Dizziness with repeated handling,Exposure may cause dizziness; context: with repeated handling.
+30,Dizziness during cleanup,Exposure may cause dizziness; context: during cleanup.
+31,Allergic skin response during mixing,Sensitive people may react to contact; context: during mixing.
+32,Allergic skin response during spraying,Sensitive people may react to contact; context: during spraying.
+33,Allergic skin response after application,Sensitive people may react to contact; context: after application.
+34,Allergic skin response with repeated handling,Sensitive people may react to contact; context: with repeated handling.
+35,Allergic skin response during cleanup,Sensitive people may react to contact; context: during cleanup.
+36,Asthma symptom aggravation during mixing,Airborne exposure may worsen symptoms; context: during mixing.
+37,Asthma symptom aggravation during spraying,Airborne exposure may worsen symptoms; context: during spraying.
+38,Asthma symptom aggravation after application,Airborne exposure may worsen symptoms; context: after application.
+39,Asthma symptom aggravation with repeated handling,Airborne exposure may worsen symptoms; context: with repeated handling.
+40,Asthma symptom aggravation during cleanup,Airborne exposure may worsen symptoms; context: during cleanup.
+41,Chemical burn concern during mixing,Concentrated contact may injure tissue; context: during mixing.
+42,Chemical burn concern during spraying,Concentrated contact may injure tissue; context: during spraying.
+43,Chemical burn concern after application,Concentrated contact may injure tissue; context: after application.
+44,Chemical burn concern with repeated handling,Concentrated contact may injure tissue; context: with repeated handling.
+45,Chemical burn concern during cleanup,Concentrated contact may injure tissue; context: during cleanup.
+46,Swallowing hazard during mixing,Accidental ingestion may be harmful; context: during mixing.
+47,Swallowing hazard during spraying,Accidental ingestion may be harmful; context: during spraying.
+48,Swallowing hazard after application,Accidental ingestion may be harmful; context: after application.
+49,Swallowing hazard with repeated handling,Accidental ingestion may be harmful; context: with repeated handling.
+50,Swallowing hazard during cleanup,Accidental ingestion may be harmful; context: during cleanup.
+51,Pet exposure concern during mixing,Pets may contact treated surfaces; context: during mixing.
+52,Pet exposure concern during spraying,Pets may contact treated surfaces; context: during spraying.
+53,Pet exposure concern after application,Pets may contact treated surfaces; context: after application.
+54,Pet exposure concern with repeated handling,Pets may contact treated surfaces; context: with repeated handling.
+55,Pet exposure concern during cleanup,Pets may contact treated surfaces; context: during cleanup.
+56,Child contact concern during mixing,Children may touch treated areas; context: during mixing.
+57,Child contact concern during spraying,Children may touch treated areas; context: during spraying.
+58,Child contact concern after application,Children may touch treated areas; context: after application.
+59,Child contact concern with repeated handling,Children may touch treated areas; context: with repeated handling.
+60,Child contact concern during cleanup,Children may touch treated areas; context: during cleanup.
+61,Inhalation concern during mixing,Spray drift may be inhaled; context: during mixing.
+62,Inhalation concern during spraying,Spray drift may be inhaled; context: during spraying.
+63,Inhalation concern after application,Spray drift may be inhaled; context: after application.
+64,Inhalation concern with repeated handling,Spray drift may be inhaled; context: with repeated handling.
+65,Inhalation concern during cleanup,Spray drift may be inhaled; context: during cleanup.
+66,Hand contamination during mixing,Residue may transfer from hands; context: during mixing.
+67,Hand contamination during spraying,Residue may transfer from hands; context: during spraying.
+68,Hand contamination after application,Residue may transfer from hands; context: after application.
+69,Hand contamination with repeated handling,Residue may transfer from hands; context: with repeated handling.
+70,Hand contamination during cleanup,Residue may transfer from hands; context: during cleanup.
+71,Eye splash hazard during mixing,Mixing can cause accidental splashes; context: during mixing.
+72,Eye splash hazard during spraying,Mixing can cause accidental splashes; context: during spraying.
+73,Eye splash hazard after application,Mixing can cause accidental splashes; context: after application.
+74,Eye splash hazard with repeated handling,Mixing can cause accidental splashes; context: with repeated handling.
+75,Eye splash hazard during cleanup,Mixing can cause accidental splashes; context: during cleanup.
+76,Protective clothing need during mixing,Handling may require skin protection; context: during mixing.
+77,Protective clothing need during spraying,Handling may require skin protection; context: during spraying.
+78,Protective clothing need after application,Handling may require skin protection; context: after application.
+79,Protective clothing need with repeated handling,Handling may require skin protection; context: with repeated handling.
+80,Protective clothing need during cleanup,Handling may require skin protection; context: during cleanup.
+81,Sensitive individual concern during mixing,Some users may be more susceptible; context: during mixing.
+82,Sensitive individual concern during spraying,Some users may be more susceptible; context: during spraying.
+83,Sensitive individual concern after application,Some users may be more susceptible; context: after application.
+84,Sensitive individual concern with repeated handling,Some users may be more susceptible; context: with repeated handling.
+85,Sensitive individual concern during cleanup,Some users may be more susceptible; context: during cleanup.
+86,Exposure during mixing during mixing,Mixing can increase contact potential; context: during mixing.
+87,Exposure during mixing during spraying,Mixing can increase contact potential; context: during spraying.
+88,Exposure during mixing after application,Mixing can increase contact potential; context: after application.
+89,Exposure during mixing with repeated handling,Mixing can increase contact potential; context: with repeated handling.
+90,Exposure during mixing during cleanup,Mixing can increase contact potential; context: during cleanup.
+91,Exposure during application during mixing,Spraying may increase contact potential; context: during mixing.
+92,Exposure during application during spraying,Spraying may increase contact potential; context: during spraying.
+93,Exposure during application after application,Spraying may increase contact potential; context: after application.
+94,Exposure during application with repeated handling,Spraying may increase contact potential; context: with repeated handling.
+95,Exposure during application during cleanup,Spraying may increase contact potential; context: during cleanup.
+96,Post-application contact during mixing,Residues may remain on treated surfaces; context: during mixing.
+97,Post-application contact during spraying,Residues may remain on treated surfaces; context: during spraying.
+98,Post-application contact after application,Residues may remain on treated surfaces; context: after application.
+99,Post-application contact with repeated handling,Residues may remain on treated surfaces; context: with repeated handling.
+100,Post-application contact during cleanup,Residues may remain on treated surfaces; context: during cleanup.

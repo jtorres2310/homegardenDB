@@ -1,0 +1,101 @@
+remedy_benefit_id,remedy_id,description
+1,1,Reduces unnecessary chemical applications through hand removal
+2,2,Encourages targeted garden management through hand removal
+3,3,Can lower exposure when applied appropriately through hand removal
+4,4,Supports integrated pest management through hand removal
+5,5,Reduces unnecessary chemical applications through pruning affected leaves
+6,6,Encourages targeted garden management through pruning affected leaves
+7,7,Can lower exposure when applied appropriately through pruning affected leaves
+8,8,Supports integrated pest management through pruning affected leaves
+9,9,Reduces unnecessary chemical applications through water spray
+10,10,Encourages targeted garden management through water spray
+11,11,Can lower exposure when applied appropriately through water spray
+12,12,Supports integrated pest management through water spray
+13,13,Reduces unnecessary chemical applications through floating row cover
+14,14,Encourages targeted garden management through floating row cover
+15,15,Can lower exposure when applied appropriately through floating row cover
+16,16,Supports integrated pest management through floating row cover
+17,17,Reduces unnecessary chemical applications through insect netting
+18,18,Encourages targeted garden management through insect netting
+19,19,Can lower exposure when applied appropriately through insect netting
+20,20,Supports integrated pest management through insect netting
+21,21,Reduces unnecessary chemical applications through yellow sticky traps
+22,22,Encourages targeted garden management through yellow sticky traps
+23,23,Can lower exposure when applied appropriately through yellow sticky traps
+24,24,Supports integrated pest management through yellow sticky traps
+25,25,Reduces unnecessary chemical applications through pheromone monitoring traps
+26,26,Encourages targeted garden management through pheromone monitoring traps
+27,27,Can lower exposure when applied appropriately through pheromone monitoring traps
+28,28,Supports integrated pest management through pheromone monitoring traps
+29,29,Reduces unnecessary chemical applications through beneficial insect habitat
+30,30,Encourages targeted garden management through beneficial insect habitat
+31,31,Can lower exposure when applied appropriately through beneficial insect habitat
+32,32,Supports integrated pest management through beneficial insect habitat
+33,33,Reduces unnecessary chemical applications through companion planting
+34,34,Encourages targeted garden management through companion planting
+35,35,Can lower exposure when applied appropriately through companion planting
+36,36,Supports integrated pest management through companion planting
+37,37,Reduces unnecessary chemical applications through mulching
+38,38,Encourages targeted garden management through mulching
+39,39,Can lower exposure when applied appropriately through mulching
+40,40,Supports integrated pest management through mulching
+41,41,Reduces unnecessary chemical applications through cardboard sheet mulch
+42,42,Encourages targeted garden management through cardboard sheet mulch
+43,43,Can lower exposure when applied appropriately through cardboard sheet mulch
+44,44,Supports integrated pest management through cardboard sheet mulch
+45,45,Reduces unnecessary chemical applications through hand hoeing
+46,46,Encourages targeted garden management through hand hoeing
+47,47,Can lower exposure when applied appropriately through hand hoeing
+48,48,Supports integrated pest management through hand hoeing
+49,49,Reduces unnecessary chemical applications through flame-free thermal weeding
+50,50,Encourages targeted garden management through flame-free thermal weeding
+51,51,Can lower exposure when applied appropriately through flame-free thermal weeding
+52,52,Supports integrated pest management through flame-free thermal weeding
+53,53,Reduces unnecessary chemical applications through solarization
+54,54,Encourages targeted garden management through solarization
+55,55,Can lower exposure when applied appropriately through solarization
+56,56,Supports integrated pest management through solarization
+57,57,Reduces unnecessary chemical applications through landscape fabric
+58,58,Encourages targeted garden management through landscape fabric
+59,59,Can lower exposure when applied appropriately through landscape fabric
+60,60,Supports integrated pest management through landscape fabric
+61,61,Reduces unnecessary chemical applications through drip irrigation
+62,62,Encourages targeted garden management through drip irrigation
+63,63,Can lower exposure when applied appropriately through drip irrigation
+64,64,Supports integrated pest management through drip irrigation
+65,65,Reduces unnecessary chemical applications through improve plant spacing
+66,66,Encourages targeted garden management through improve plant spacing
+67,67,Can lower exposure when applied appropriately through improve plant spacing
+68,68,Supports integrated pest management through improve plant spacing
+69,69,Reduces unnecessary chemical applications through morning irrigation
+70,70,Encourages targeted garden management through morning irrigation
+71,71,Can lower exposure when applied appropriately through morning irrigation
+72,72,Supports integrated pest management through morning irrigation
+73,73,Reduces unnecessary chemical applications through remove infected debris
+74,74,Encourages targeted garden management through remove infected debris
+75,75,Can lower exposure when applied appropriately through remove infected debris
+76,76,Supports integrated pest management through remove infected debris
+77,77,Reduces unnecessary chemical applications through sanitize garden tools
+78,78,Encourages targeted garden management through sanitize garden tools
+79,79,Can lower exposure when applied appropriately through sanitize garden tools
+80,80,Supports integrated pest management through sanitize garden tools
+81,81,Reduces unnecessary chemical applications through resistant plant varieties
+82,82,Encourages targeted garden management through resistant plant varieties
+83,83,Can lower exposure when applied appropriately through resistant plant varieties
+84,84,Supports integrated pest management through resistant plant varieties
+85,85,Reduces unnecessary chemical applications through crop rotation
+86,86,Encourages targeted garden management through crop rotation
+87,87,Can lower exposure when applied appropriately through crop rotation
+88,88,Supports integrated pest management through crop rotation
+89,89,Reduces unnecessary chemical applications through soil health improvement
+90,90,Encourages targeted garden management through soil health improvement
+91,91,Can lower exposure when applied appropriately through soil health improvement
+92,92,Supports integrated pest management through soil health improvement
+93,93,Reduces unnecessary chemical applications through scout and threshold
+94,94,Encourages targeted garden management through scout and threshold
+95,95,Can lower exposure when applied appropriately through scout and threshold
+96,96,Supports integrated pest management through scout and threshold
+97,97,Reduces unnecessary chemical applications through physical slug barrier
+98,98,Encourages targeted garden management through physical slug barrier
+99,99,Can lower exposure when applied appropriately through physical slug barrier
+100,100,Supports integrated pest management through physical slug barrier

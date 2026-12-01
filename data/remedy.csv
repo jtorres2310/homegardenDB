@@ -1,0 +1,101 @@
+remedy_id,name,description
+1,Hand removal for raised beds,Remove visible pests or weeds manually; suited raised beds
+2,Hand removal for container gardens,Remove visible pests or weeds manually; suited container gardens
+3,Hand removal for backyard plots,Remove visible pests or weeds manually; suited backyard plots
+4,Hand removal for community gardens,Remove visible pests or weeds manually; suited community gardens
+5,Pruning affected leaves for raised beds,Cut away heavily affected plant tissue; suited raised beds
+6,Pruning affected leaves for container gardens,Cut away heavily affected plant tissue; suited container gardens
+7,Pruning affected leaves for backyard plots,Cut away heavily affected plant tissue; suited backyard plots
+8,Pruning affected leaves for community gardens,Cut away heavily affected plant tissue; suited community gardens
+9,Water spray for raised beds,Dislodge soft-bodied insects with water; suited raised beds
+10,Water spray for container gardens,Dislodge soft-bodied insects with water; suited container gardens
+11,Water spray for backyard plots,Dislodge soft-bodied insects with water; suited backyard plots
+12,Water spray for community gardens,Dislodge soft-bodied insects with water; suited community gardens
+13,Floating row cover for raised beds,Exclude pests using breathable fabric; suited raised beds
+14,Floating row cover for container gardens,Exclude pests using breathable fabric; suited container gardens
+15,Floating row cover for backyard plots,Exclude pests using breathable fabric; suited backyard plots
+16,Floating row cover for community gardens,Exclude pests using breathable fabric; suited community gardens
+17,Insect netting for raised beds,Block insect access with fine mesh; suited raised beds
+18,Insect netting for container gardens,Block insect access with fine mesh; suited container gardens
+19,Insect netting for backyard plots,Block insect access with fine mesh; suited backyard plots
+20,Insect netting for community gardens,Block insect access with fine mesh; suited community gardens
+21,Yellow sticky traps for raised beds,Monitor flying insects with sticky cards; suited raised beds
+22,Yellow sticky traps for container gardens,Monitor flying insects with sticky cards; suited container gardens
+23,Yellow sticky traps for backyard plots,Monitor flying insects with sticky cards; suited backyard plots
+24,Yellow sticky traps for community gardens,Monitor flying insects with sticky cards; suited community gardens
+25,Pheromone monitoring traps for raised beds,Monitor target insects with lures; suited raised beds
+26,Pheromone monitoring traps for container gardens,Monitor target insects with lures; suited container gardens
+27,Pheromone monitoring traps for backyard plots,Monitor target insects with lures; suited backyard plots
+28,Pheromone monitoring traps for community gardens,Monitor target insects with lures; suited community gardens
+29,Beneficial insect habitat for raised beds,Support natural enemies with flowers; suited raised beds
+30,Beneficial insect habitat for container gardens,Support natural enemies with flowers; suited container gardens
+31,Beneficial insect habitat for backyard plots,Support natural enemies with flowers; suited backyard plots
+32,Beneficial insect habitat for community gardens,Support natural enemies with flowers; suited community gardens
+33,Companion planting for raised beds,Diversify planting to support ecology; suited raised beds
+34,Companion planting for container gardens,Diversify planting to support ecology; suited container gardens
+35,Companion planting for backyard plots,Diversify planting to support ecology; suited backyard plots
+36,Companion planting for community gardens,Diversify planting to support ecology; suited community gardens
+37,Mulching for raised beds,Suppress weeds with organic cover; suited raised beds
+38,Mulching for container gardens,Suppress weeds with organic cover; suited container gardens
+39,Mulching for backyard plots,Suppress weeds with organic cover; suited backyard plots
+40,Mulching for community gardens,Suppress weeds with organic cover; suited community gardens
+41,Cardboard sheet mulch for raised beds,Block light to suppress weeds; suited raised beds
+42,Cardboard sheet mulch for container gardens,Block light to suppress weeds; suited container gardens
+43,Cardboard sheet mulch for backyard plots,Block light to suppress weeds; suited backyard plots
+44,Cardboard sheet mulch for community gardens,Block light to suppress weeds; suited community gardens
+45,Hand hoeing for raised beds,Remove small weeds mechanically; suited raised beds
+46,Hand hoeing for container gardens,Remove small weeds mechanically; suited container gardens
+47,Hand hoeing for backyard plots,Remove small weeds mechanically; suited backyard plots
+48,Hand hoeing for community gardens,Remove small weeds mechanically; suited community gardens
+49,Flame-free thermal weeding for raised beds,Use approved hot-water weed treatment; suited raised beds
+50,Flame-free thermal weeding for container gardens,Use approved hot-water weed treatment; suited container gardens
+51,Flame-free thermal weeding for backyard plots,Use approved hot-water weed treatment; suited backyard plots
+52,Flame-free thermal weeding for community gardens,Use approved hot-water weed treatment; suited community gardens
+53,Solarization for raised beds,Use covered moist soil and sunlight; suited raised beds
+54,Solarization for container gardens,Use covered moist soil and sunlight; suited container gardens
+55,Solarization for backyard plots,Use covered moist soil and sunlight; suited backyard plots
+56,Solarization for community gardens,Use covered moist soil and sunlight; suited community gardens
+57,Landscape fabric for raised beds,Suppress weeds with permeable barrier; suited raised beds
+58,Landscape fabric for container gardens,Suppress weeds with permeable barrier; suited container gardens
+59,Landscape fabric for backyard plots,Suppress weeds with permeable barrier; suited backyard plots
+60,Landscape fabric for community gardens,Suppress weeds with permeable barrier; suited community gardens
+61,Drip irrigation for raised beds,Deliver water directly to root zone; suited raised beds
+62,Drip irrigation for container gardens,Deliver water directly to root zone; suited container gardens
+63,Drip irrigation for backyard plots,Deliver water directly to root zone; suited backyard plots
+64,Drip irrigation for community gardens,Deliver water directly to root zone; suited community gardens
+65,Improve plant spacing for raised beds,Increase airflow between plants; suited raised beds
+66,Improve plant spacing for container gardens,Increase airflow between plants; suited container gardens
+67,Improve plant spacing for backyard plots,Increase airflow between plants; suited backyard plots
+68,Improve plant spacing for community gardens,Increase airflow between plants; suited community gardens
+69,Morning irrigation for raised beds,Water early to reduce leaf wetness; suited raised beds
+70,Morning irrigation for container gardens,Water early to reduce leaf wetness; suited container gardens
+71,Morning irrigation for backyard plots,Water early to reduce leaf wetness; suited backyard plots
+72,Morning irrigation for community gardens,Water early to reduce leaf wetness; suited community gardens
+73,Remove infected debris for raised beds,Dispose of infected plant material; suited raised beds
+74,Remove infected debris for container gardens,Dispose of infected plant material; suited container gardens
+75,Remove infected debris for backyard plots,Dispose of infected plant material; suited backyard plots
+76,Remove infected debris for community gardens,Dispose of infected plant material; suited community gardens
+77,Sanitize garden tools for raised beds,Clean tools between affected plants; suited raised beds
+78,Sanitize garden tools for container gardens,Clean tools between affected plants; suited container gardens
+79,Sanitize garden tools for backyard plots,Clean tools between affected plants; suited backyard plots
+80,Sanitize garden tools for community gardens,Clean tools between affected plants; suited community gardens
+81,Resistant plant varieties for raised beds,Choose varieties with disease resistance; suited raised beds
+82,Resistant plant varieties for container gardens,Choose varieties with disease resistance; suited container gardens
+83,Resistant plant varieties for backyard plots,Choose varieties with disease resistance; suited backyard plots
+84,Resistant plant varieties for community gardens,Choose varieties with disease resistance; suited community gardens
+85,Crop rotation for raised beds,Rotate plant families between seasons; suited raised beds
+86,Crop rotation for container gardens,Rotate plant families between seasons; suited container gardens
+87,Crop rotation for backyard plots,Rotate plant families between seasons; suited backyard plots
+88,Crop rotation for community gardens,Rotate plant families between seasons; suited community gardens
+89,Soil health improvement for raised beds,Improve soil structure with compost; suited raised beds
+90,Soil health improvement for container gardens,Improve soil structure with compost; suited container gardens
+91,Soil health improvement for backyard plots,Improve soil structure with compost; suited backyard plots
+92,Soil health improvement for community gardens,Improve soil structure with compost; suited community gardens
+93,Scout and threshold for raised beds,Treat only when monitoring justifies it; suited raised beds
+94,Scout and threshold for container gardens,Treat only when monitoring justifies it; suited container gardens
+95,Scout and threshold for backyard plots,Treat only when monitoring justifies it; suited backyard plots
+96,Scout and threshold for community gardens,Treat only when monitoring justifies it; suited community gardens
+97,Physical slug barrier for raised beds,Block crawling pests around beds; suited raised beds
+98,Physical slug barrier for container gardens,Block crawling pests around beds; suited container gardens
+99,Physical slug barrier for backyard plots,Block crawling pests around beds; suited backyard plots
+100,Physical slug barrier for community gardens,Block crawling pests around beds; suited community gardens
